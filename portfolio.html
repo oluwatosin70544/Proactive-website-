@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | ProactiveEdge</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-bolt"></i> Proactive<span>Edge</span>
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html" class="btn btn-primary" style="color: white;">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="section" style="padding-top: 10rem; background: var(--bg-color); text-align: center;">
+        <div class="container reveal">
+            <span class="section-subtitle">Our Work</span>
+            <h1>Selected Projects</h1>
+            <p style="max-width: 600px; margin: 1rem auto 0;">Explore a selection of our recent projects showcasing our expertise in design, development, and digital strategy.</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section">
+        <div class="container">
+            <!-- Filters -->
+            <div class="portfolio-filters reveal">
+                <button class="filter-btn active" data-filter="all">All Work</button>
+                <button class="filter-btn" data-filter="web">Website Design</button>
+                <button class="filter-btn" data-filter="app">Mobile Apps</button>
+                <button class="filter-btn" data-filter="graphic">Graphics</button>
+                <button class="filter-btn" data-filter="figma">Figma UI/UX</button>
+            </div>
+            
+            <!-- Grid -->
+            <div class="portfolio-grid reveal">
+                <!-- Project 1 -->
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-img">
+                        <img src="assets/images/portfolio_web.png" alt="Fintech Website">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="btn btn-primary">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Website Design</span>
+                        <h3>Fintech Landing Page</h3>
+                        <p>A modern, high-converting landing page for a financial startup.</p>
+                        <div style="margin-top: 10px; font-size: 0.8rem; color: var(--text-light);">
+                            <i class="fa-brands fa-react"></i> React &nbsp; <i class="fa-brands fa-figma"></i> Figma
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="portfolio-item" data-category="app">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800" alt="Mobile App UI">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="btn btn-primary">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Mobile Apps</span>
+                        <h3>Fitness Tracker App</h3>
+                        <p>Sleek iOS app design focusing on user engagement.</p>
+                        <div style="margin-top: 10px; font-size: 0.8rem; color: var(--text-light);">
+                            <i class="fa-solid fa-mobile-screen"></i> Swift &nbsp; <i class="fa-brands fa-figma"></i> Figma
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="portfolio-item" data-category="graphic">
+                    <div class="portfolio-img">
+                        <img src="Gapics%20design.jpg" alt="Social Media Campaign">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="btn btn-primary">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Graphics Design</span>
+                        <h3>E-commerce Campaign</h3>
+                        <p>Vibrant marketing assets for an apparel brand.</p>
+                        <div style="margin-top: 10px; font-size: 0.8rem; color: var(--text-light);">
+                            <i class="fa-solid fa-palette"></i> Illustrator &nbsp; <i class="fa-solid fa-camera"></i> Photoshop
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio-item" data-category="figma">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1618761714954-0b8cd0026356?auto=format&fit=crop&q=80&w=800" alt="SaaS Dashboard UI">
+                        <div class="portfolio-overlay">
+                            <a href="#" class="btn btn-primary">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Figma UI/UX</span>
+                        <h3>SaaS Dashboard</h3>
+                        <p>Comprehensive analytics dashboard UI system.</p>
+                        <div style="margin-top: 10px; font-size: 0.8rem; color: var(--text-light);">
+                            <i class="fa-brands fa-figma"></i> Figma
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section reveal">
+        <div class="container">
+            <h2>Like what you see?</h2>
+            <p>Let's collaborate to create something equally amazing for your brand.</p>
+            <a href="contact.html" class="btn btn-secondary" style="background: var(--white); color: var(--primary);">
+                Contact Me
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color: var(--white); margin-bottom: 1rem; display: inline-block;">
+                        <i class="fa-solid fa-bolt"></i> Proactive<span style="color: var(--primary);">Edge</span>
+                    </a>
+                    <p class="footer-desc">A premium creative agency dedicated to delivering top-tier digital experiences that convert.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>hello@proactiveedge.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ProactiveEdge Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

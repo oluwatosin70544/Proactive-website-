@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProactiveEdge | Creative Design & Development Agency</title>
+    <meta name="description" content="Helping Businesses Grow Through Smart Design & Digital Solutions. Website Design, Mobile Apps, Graphics, UI/UX (Figma).">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-bolt"></i> Proactive<span>Edge</span>
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="btn btn-primary" style="color: white;">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-subtitle">Creative Agency</span>
+                <h1 class="hero-title">Helping Businesses Grow Through Smart Design & Digital Solutions</h1>
+                <p class="hero-desc">Website Design | Mobile Apps | Graphics | UI/UX (Figma)</p>
+                
+                <div class="hero-btns">
+                    <a href="portfolio.html" class="btn btn-primary">
+                        View Portfolio <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="contact.html" class="btn btn-outline">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <img src="assets/images/hero.png" alt="ProactiveEdge Digital Agency" />
+                
+                <div class="floating-card card-1">
+                    <div style="background: rgba(255, 107, 0, 0.1); color: var(--primary); padding: 10px; border-radius: 50%;">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div>
+                        <div style="font-weight: 700; color: var(--secondary);">Top Rated</div>
+                        <div style="font-size: 0.8rem; color: var(--text-light);">Agency</div>
+                    </div>
+                </div>
+                
+                <div class="floating-card card-2">
+                    <div style="background: rgba(10, 31, 68, 0.1); color: var(--secondary); padding: 10px; border-radius: 50%;">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+                    <div>
+                        <div style="font-weight: 700; color: var(--secondary);">100+</div>
+                        <div style="font-size: 0.8rem; color: var(--text-light);">Projects Done</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">What I Do</span>
+                <h2>Comprehensive Digital Services</h2>
+                <p>Delivering exceptional results through strategic design and development.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3>Website Design</h3>
+                    <p>Custom, responsive websites that look beautiful and convert visitors into loyal customers.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Intuitive and high-performance mobile applications for iOS and Android platforms.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+                    <h3>Graphics Design</h3>
+                    <p>Eye-catching social media graphics, branding, and promotional materials.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-brands fa-figma"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>User-centric interfaces built in Figma that ensure seamless and engaging experiences.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                    </div>
+                    <h3>Email Marketing</h3>
+                    <p>Strategic email campaigns designed to nurture leads and maximize conversions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Preview -->
+    <section class="section reveal" style="background: var(--bg-color);">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Recent Work</span>
+                <h2>Featured Projects</h2>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <img src="assets/images/portfolio_web.png" alt="E-Commerce Website Redesign">
+                        <div class="portfolio-overlay">
+                            <a href="portfolio.html" class="btn btn-primary">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Website Design</span>
+                        <h3>Fintech Landing Page</h3>
+                        <p>A modern, high-converting landing page for a financial startup.</p>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800" alt="Mobile App UI">
+                        <div class="portfolio-overlay">
+                            <a href="portfolio.html" class="btn btn-primary">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Mobile Apps</span>
+                        <h3>Fitness Tracker App</h3>
+                        <p>Sleek iOS app design focusing on user engagement and health metrics.</p>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <img src="Gapics%20design.jpg" alt="Social Media Campaign">
+                        <div class="portfolio-overlay">
+                            <a href="portfolio.html" class="btn btn-primary">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Graphics Design</span>
+                        <h3>Social Media Campaign</h3>
+                        <p>Vibrant marketing assets for a leading e-commerce brand.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="portfolio.html" class="btn btn-secondary">
+                    View Full Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Summary -->
+    <section class="section about-summary reveal">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="hero-subtitle" style="color: var(--white); background: rgba(255,107,0,0.2); padding: 5px 15px; border-radius: 20px;">Who We Are</span>
+                    <h2>Solving Problems with Creative Solutions</h2>
+                    <p style="margin-bottom: 1.5rem;">At ProactiveEdge, we don't just create pretty designs. We build strategic digital solutions tailored to solve your unique business challenges and drive substantial growth.</p>
+                    <p>With expertise spanning from intuitive UI/UX design to robust web development, we act as your dedicated creative partner every step of the way.</p>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h4>99%</h4>
+                            <p>Client Satisfaction</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>5+</h4>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-img">
+                    <img src="assets/images/profile.png" alt="Creative Director">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section reveal">
+        <div class="container">
+            <h2>Let's build something amazing together</h2>
+            <p>Ready to elevate your digital presence? Get in touch today and let's discuss how we can bring your vision to life.</p>
+            <a href="contact.html" class="btn btn-secondary" style="background: var(--white); color: var(--primary);">
+                Start a Project
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color: var(--white); margin-bottom: 1rem; display: inline-block;">
+                        <i class="fa-solid fa-bolt"></i> Proactive<span style="color: var(--primary);">Edge</span>
+                    </a>
+                    <p class="footer-desc">A premium creative agency dedicated to delivering top-tier digital experiences that convert.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Upwork"><i class="fa-solid fa-briefcase"></i></a>
+                        <a href="#" aria-label="Fiverr"><i class="fa-solid fa-star"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Web Design</a></li>
+                        <li><a href="#">Mobile Apps</a></li>
+                        <li><a href="#">UI/UX Design</a></li>
+                        <li><a href="#">Graphics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>123 Creative Studio, Design Ave, NY 10001</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>hello@proactiveedge.com</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ProactiveEdge Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

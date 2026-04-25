@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | ProactiveEdge</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-bolt"></i> Proactive<span>Edge</span>
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="section" style="padding-top: 10rem; background: var(--secondary); color: var(--white); text-align: center;">
+        <div class="container reveal">
+            <h1 style="color: var(--white);">Let's Start a Conversation</h1>
+            <p style="color: rgba(255,255,255,0.8); max-width: 600px; margin: 1rem auto 0;">Have a project in mind? Fill out the form below or reach out directly.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" style="background: var(--bg-color);">
+        <div class="container">
+            <div class="hero-grid" style="align-items: flex-start;">
+                <!-- Contact Info -->
+                <div class="reveal">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 style="margin-bottom: 2rem;">Don't hesitate to say hello!</h2>
+                    
+                    <div style="display: flex; gap: 1.5rem; margin-bottom: 2rem;">
+                        <div style="width: 50px; height: 50px; background: rgba(255, 107, 0, 0.1); color: var(--primary); display: flex; align-items: center; justify-content: center; border-radius: 12px; font-size: 1.5rem;">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4 style="margin-bottom: 0.2rem;">Email Us</h4>
+                            <p>hello@proactiveedge.com</p>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; gap: 1.5rem; margin-bottom: 2rem;">
+                        <div style="width: 50px; height: 50px; background: rgba(255, 107, 0, 0.1); color: var(--primary); display: flex; align-items: center; justify-content: center; border-radius: 12px; font-size: 1.5rem;">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 style="margin-bottom: 0.2rem;">Call Us</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 3rem;">
+                        <h4 style="margin-bottom: 1rem;">Connect with me</h4>
+                        <div class="social-links">
+                            <a href="#" style="background: var(--secondary);"><i class="fa-solid fa-briefcase"></i></a>
+                            <a href="#" style="background: var(--secondary);"><i class="fa-solid fa-star"></i></a>
+                            <a href="#" style="background: var(--secondary);"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" style="background: var(--secondary);"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-form-container reveal" style="animation-delay: 0.2s;">
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Project Type</label>
+                            <select id="service" class="form-control" required>
+                                <option value="" disabled selected>Select a service</option>
+                                <option value="web">Website Design</option>
+                                <option value="app">Mobile App Development</option>
+                                <option value="graphic">Graphics / Branding</option>
+                                <option value="uiux">UI/UX Design (Figma)</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Describe your project</label>
+                            <textarea id="message" class="form-control" placeholder="Tell us about your goals, timeline, and budget..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Attachments (Optional)</label>
+                            <div class="file-upload-wrapper">
+                                <input type="file" id="file-upload" class="file-upload-input" multiple accept=".pdf,.doc,.docx,.png,.jpg,.jpeg,.mp3,.wav">
+                                <i class="fa-solid fa-cloud-arrow-up" style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                                <h4>Drop files or click to upload</h4>
+                                <p style="font-size: 0.875rem; margin-top: 0.5rem;">Support for docs, images, and voice recordings</p>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color: var(--white); margin-bottom: 1rem; display: inline-block;">
+                        <i class="fa-solid fa-bolt"></i> Proactive<span style="color: var(--primary);">Edge</span>
+                    </a>
+                    <p class="footer-desc">A premium creative agency dedicated to delivering top-tier digital experiences that convert.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ProactiveEdge Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
